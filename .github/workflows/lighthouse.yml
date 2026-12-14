@@ -28,7 +28,7 @@ jobs:
         working-directory: Frontend
 
       - name: Run Lighthouse
-        uses: treosh/lighthouse-ci-action@v11
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             http://localhost:4173/ar
